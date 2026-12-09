@@ -55,7 +55,7 @@ function messageURL(messageId: string): string {
               </time>
             </header>
             {column.showMetadata && <IndigestMetadata metadata={message.metadata} schema={metadataSchema} />}
-            <p><SlackRichText text={truncateSlackWords(message.text, 18)} /></p>
+            <p><SlackRichText text={truncateSlackWords(message.formattedText || message.text, 18)} /></p>
           </article>
         )) : (
           <p class="slack-empty">No messages are available right now.</p>

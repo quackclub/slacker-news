@@ -23,6 +23,8 @@ export type IndigestMessage = {
   userId: string;
   userName: string;
   text: string;
+  /** Slack mrkdwn with links, channels and bold intact; `text` is plain. */
+  formattedText?: string;
   timestamp: string;
   metadata?: Record<string, unknown> | string;
 };

@@ -54,7 +54,7 @@ function getMessagesPerRow(column: { homepageMessagesPerRow?: number }): number 
                 {firstMetadataValue(message.metadata) ?? column.title}
               </a>
             </h3>
-            <span><SlackRichText text={message.text} /></span>
+            <span><SlackRichText text={message.formattedText || message.text} /></span>
             {column.showMetadata && <IndigestMetadata metadata={message.metadata} schema={column.metadataSchema} compact />}
           </article>
          

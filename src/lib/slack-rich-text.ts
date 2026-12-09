@@ -5,10 +5,10 @@ export type Token =
   | { type: "channel-candidate"; value: string }
   | { type: "link"; url: string; label: string }
   | { type: "emoji"; name: string }
-  | { type: "bold" | "italic"; children: Token[] };
+  | { type: "bold" | "italic" | "strike"; children: Token[] };
 
 export function truncateSlackWords(input: string, count: number): string {
-  const words = input.replace(/\s+/g, " ").trim().split(" ").filter(Boolean);
+  const words = (input.replace(/\s+/g, " ").trim().match(/(?:<[^>]*>|\S)+/g) ?? []);
   const wordWeight = (word: string) => word.split(/-+/).filter(Boolean).length;
   const totalWeight = words.reduce((sum, word) => sum + wordWeight(word), 0);
   if (totalWeight <= count) return input;
