@@ -78,7 +78,7 @@ if (!column || !message) {
       </header>
 
       <div class="story-body slack-story-body">
-        <SlackRichText text={message.text} />
+        <SlackRichText text={message.formattedText || message.text} />
         {column.showMetadata && <IndigestMetadata metadata={message.metadata} schema={metadataSchema} />}
       </div>
 

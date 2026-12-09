@@ -13,6 +13,7 @@ review-import.json
 .turbo
 .next
 .vercel/
+.claude
 
 .env
 .env.local
@@ -20,3 +21,8 @@ review-import.json
 .env.test
 .env.production
 .vercel
+
+.herdr
+
+# Leftovers from the old monorepo layout
+apps/

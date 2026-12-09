@@ -8,6 +8,7 @@
     "homepageMessagesPerRow": 3,
     "homepageLimit": 6,
     "showMetadata": false,
+    "rss": true,
     "limit": 1000
   },
   {
@@ -19,6 +20,7 @@
     "homepageMessagesPerRow": 4,
     "homepageLimit": 12,
     "showMetadata": false,
+    "rss": true,
     "limit": 1000
   },
   {
@@ -30,6 +32,7 @@
     "homepageLimit": 12,
     "showMetadata": false,
     "authRequired": true,
+    "rss": true,
     "limit": 1000
   },
   {
@@ -42,6 +45,7 @@
     "homepageLimit": 3,
     "limit": 1000,
     "authRequired": true,
+    "rss": true,
     "showMetadata": false
   }
 ]
